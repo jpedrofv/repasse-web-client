@@ -1,0 +1,13 @@
+name: repasse-web-client
+
+services:
+  web-client:
+    build: .
+    ports:
+      - "127.0.0.1:8080:8080"
+
+# Rede compartilhada com os outros repositórios do Repasse.
+networks:
+  default:
+    name: repasse
+    external: true
